@@ -1,6 +1,7 @@
 # Core model-development and validation code
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25369245.svg)](https://doi.org/10.5281/zenodo.25369245)
 
 Public software release: **v1.0.0** (18 December 2026).
 
@@ -152,10 +153,11 @@ exploratory rather than confirmatory.
 
 ## Citation
 
-Please cite the archived Zenodo software record for the exact version used. The
-version-specific DOI will be added to this README after the public Zenodo deposit
-is published. Citation metadata are provided in `CITATION.cff` and
-`.zenodo.json`.
+Please cite the archived Zenodo software record for the exact version used:
+Liu, Z. *Core model-development and validation code for survival prediction after
+second primary malignancy in oral squamous cell carcinoma* (Version 1.0.0).
+Zenodo. https://doi.org/10.5281/zenodo.25369245 (2026). Citation metadata are
+provided in `CITATION.cff` and `.zenodo.json`.
 
 ## License
 
