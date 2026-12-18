@@ -1,0 +1,21 @@
+﻿outer_fold,model,selected_parameter
+1,Ridge clinical Cox,0.03
+1,Elastic-net Cox,np.float64(0.0019306977288832496)
+1,Random survival forest,"(5, 'sqrt')"
+1,XGBoost survival-AFT,"(3, 0.03, 500, 1.2)"
+2,Ridge clinical Cox,0.01
+2,Elastic-net Cox,np.float64(0.0007196856730011522)
+2,Random survival forest,"(5, 'sqrt')"
+2,XGBoost survival-AFT,"(3, 0.03, 500, 1.2)"
+3,Ridge clinical Cox,0.03
+3,Elastic-net Cox,np.float64(0.0007196856730011522)
+3,Random survival forest,"(5, 'sqrt')"
+3,XGBoost survival-AFT,"(3, 0.03, 500, 1.2)"
+4,Ridge clinical Cox,0.03
+4,Elastic-net Cox,np.float64(0.00026826957952797245)
+4,Random survival forest,"(5, 'sqrt')"
+4,XGBoost survival-AFT,"(2, 0.03, 400, 1.0)"
+5,Ridge clinical Cox,0.03
+5,Elastic-net Cox,np.float64(0.0007196856730011522)
+5,Random survival forest,"(5, 'sqrt')"
+5,XGBoost survival-AFT,"(3, 0.03, 500, 1.2)"

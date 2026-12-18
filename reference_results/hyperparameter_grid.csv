@@ -1,0 +1,5 @@
+﻿model,tuned_parameter,candidate_values,fixed_settings,final_full_development_selection
+Ridge clinical Cox,lifelines penalizer (L2),0.0; 0.001; 0.003; 0.01; 0.03; 0.1,l1_ratio=0,0.01
+Elastic-net Cox,alpha,0.0001; 0.000268269579528; 0.000719685673001; 0.00193069772888; 0.00517947467923; 0.0138949549437; 0.0372759372031; 0.1,l1_ratio=0.95; max_iter=100000; fit_baseline_model=True,0.0007196856730011522
+Random survival forest,"(min_samples_leaf, max_features)","(5,sqrt); (10,sqrt); (20,sqrt); (10,0.5)",n_estimators=350; min_samples_split=20,"(5, 'sqrt')"
+XGBoost survival-AFT,"(max_depth, eta, boosting_rounds, AFT_scale)","(2,0.03,400,1.0); (3,0.03,500,1.2); (3,0.05,350,1.2)",normal AFT; subsample=0.8; colsample_bytree=0.8,"(3, 0.03, 500, 1.2)"
