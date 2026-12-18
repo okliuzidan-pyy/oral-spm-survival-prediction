@@ -1,0 +1,22 @@
+{
+  "title": "Core model-development and validation code for survival prediction after second primary malignancy in oral squamous cell carcinoma",
+  "upload_type": "software",
+  "description": "Python code supporting leakage-controlled candidate-model evaluation, fitting of the locked 10-domain ridge Cox model, temporal validation, small independent single-center external validation, calibration, time-dependent discrimination, prediction-error assessment, exploratory decision-curve analysis, risk stratification, and numerical verification. Patient-level SEER and hospital data are not included. The archive contains header-only input templates, predictor coding documentation, locked aggregate reference results, model coefficients, transformation parameters, risk cut points, and baseline survival estimates.",
+  "creators": [
+    {"name": "Liu, Zimin", "affiliation": "Department of Head and Neck Surgery, Cancer Hospital of Shantou University Medical College, Shantou, China"}
+  ],
+  "access_right": "open",
+  "license": "MIT",
+  "version": "1.0.0",
+  "language": "eng",
+  "keywords": [
+    "oral squamous cell carcinoma",
+    "second primary malignancy",
+    "survival prediction",
+    "ridge Cox regression",
+    "temporal validation",
+    "external validation",
+    "SEER"
+  ],
+  "notes": "The software archive does not include patient-level SEER or hospital data. SEER data must be obtained independently under the applicable Data Use Agreement. Hospital validation data remain restricted by privacy and ethics requirements."
+}

@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the archived version-specific Zenodo record."
+title: "Core model-development and validation code for survival prediction after second primary malignancy in oral squamous cell carcinoma"
+type: software
+version: 1.0.0
+date-released: 2026-12-18
+license: MIT
+authors:
+  - family-names: Liu
+    given-names: Zimin
+keywords:
+  - oral squamous cell carcinoma
+  - second primary malignancy
+  - survival prediction
+  - ridge Cox regression
+  - temporal validation
+  - external validation
+  - SEER
+abstract: >-
+  Python code supporting candidate-model evaluation, final ridge Cox model
+  fitting, temporal validation, small independent single-center external
+  validation, calibration, discrimination, prediction-error assessment,
+  exploratory decision-curve analysis, risk stratification, and numerical
+  verification. Patient-level SEER and hospital data are not included.
